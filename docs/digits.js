@@ -1,5 +1,11 @@
 import { $, bars, matrix } from './charts.js'
 
+function modelScore(n) {
+  if (n < 0.005) return '&lt;0.01%'
+  if (n > 99.995) return '&gt;99.99%'
+  return n.toFixed(2)+'%'
+}
+
 export function inference(weights, pixels) {
   const hidden = new Float32Array(512)
   const logits = new Float32Array(10)
@@ -79,7 +85,7 @@ export function digitPanel(data) {
     const x=normalize(canvas)
     if(!x){out.textContent='Draw a digit in the black square or load the example.';return}
     const scores=inference(weights,x)
-    out.innerHTML='<h3>Prediction · '+scores[0][0]+'</h3>'+bars(scores.slice(0,5).map(([i,v])=>['Digit '+i,v]))
+    out.innerHTML='<h3>Prediction · '+scores[0][0]+'</h3>'+bars(scores.slice(0,5).map(([i,v])=>['Digit '+i,v]),modelScore)
   }
   function point(e) {
     const rect=canvas.getBoundingClientRect()

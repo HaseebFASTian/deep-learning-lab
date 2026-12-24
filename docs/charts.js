@@ -19,10 +19,10 @@ export function connect(callback, id = 'options') {
   }
 }
 
-export function bars(items) {
+export function bars(items, format = percent) {
   return '<div class="bars">' + items.map(([name, score]) =>
     '<div class="bar"><span>' + name + '</span><div class="track" aria-hidden="true"><i style="width:' +
-    score + '%"></i></div><span>' + percent(score) + '</span></div>'
+    score + '%"></i></div><span>' + format(score) + '</span></div>'
   ).join('') + '</div>'
 }
 

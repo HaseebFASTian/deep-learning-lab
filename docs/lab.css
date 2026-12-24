@@ -79,7 +79,8 @@ footer a { font-weight: 550 }
 .footer-nav, .controls { gap: 1em; flex-wrap: wrap }
 .muted,.note { color: var(--muted); font-size: .94em }
 .note { margin-top: 1.1em; max-width: 92ch }
-.table-scroll { overflow-x: auto; margin-top: .8em; max-height: 460px }
+.table-scroll { overflow-x: auto; margin-top: .8em }
+#trials .table-scroll { max-height: 460px }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .97em }
 td,th { padding: .68em .8em; white-space: nowrap; border-bottom: 1px solid #e5e8ef; text-align: right }
 th { background: #f3f6fc; color: #43536e; font-size: .92em; font-weight: 600; position: sticky; top: 0 }
@@ -144,3 +145,5 @@ td.cm,th.cm { text-align: center; min-width: 47px }
   footer { font-size:14px; gap:7px }
 }
 @media(prefers-reduced-motion:reduce) { * { transition:none!important } }
+
+#scores:has(h3) .bar { grid-template-columns: 5.4em 1fr 4.8em }
