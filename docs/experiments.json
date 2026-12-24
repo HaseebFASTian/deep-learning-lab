@@ -1,0 +1,1980 @@
+{
+  "fashion": {
+    "samples": [
+      {
+        "id": 788,
+        "name": "Sneaker",
+        "pixels": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAQAAAQAAAAAAAAECAgIAAAAAAAAAAAAAAAAAAAACAABbQ4pSAAAAAAAAAAAAAAAAAAAAAAAAAAMAAgBTzY+/1/DNZzUmAQAAAAAAAAAAAAAAAAABAgAAoWidxLTI3LKuxWcAAAAAAAAAAAAAAAAAAAEAYvLF1tLDxt2vsMotAAAAAAAAAAAAAAAAAAEAAOXhyNbNx87dz8jPAAAAAAAAAAAAAAAAAAAAAFfg0tbLyMzX4N3i8AAAAAAAAAAAAAAAAAAAAB7429zNzcTW4tPU6ccAAAAAAAEAAAAABAMAABvx5dzT0MrP187b1ee0AAAAAAABAAAABwAAAFvt3NnXy8jL1NDT2tnh7QAAAAAAAAAAAAAASLP/2N3bwsjM0tTIweTf2/8aAAAAAAEAAABoqf7fzNzOw9LG09DT067k29X/OgABAAAAABjM4d/M0NrL1sfJ0tLP2dfG2czS9m4AAAAAAmTh1snO2NDLzMXK0M7Lzs/Z8PP94v9cAAASmM3e1c/aysnMysnLy87a6/X47s6ghGRqNACw8OjYz8/PzMjNztnh7Pjz3rmVYjs4R2WBoj8WcZi60tnb3P77/Pfhz6d/VzM1UXCKlYdoQB4APioAABUsQktNRzEtPicvRG6UnolXJwEAAAAAACFSQjUbCwIAAwQCAHKgmJV0QggAAAAAAAEDAwAAABAaJCovKygsKAopMBAAAAAAAAMCAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            14,
+            15,
+            11,
+            7
+          ],
+          [
+            0,
+            5,
+            10,
+            16
+          ],
+          [
+            10,
+            6,
+            18,
+            13
+          ],
+          [
+            7,
+            13,
+            21,
+            15
+          ]
+        ],
+        "pred": [
+          [
+            "Sneaker",
+            "Sneaker",
+            "Sneaker",
+            "Sneaker",
+            "Sneaker"
+          ],
+          [
+            "Sneaker",
+            "Ankle boot",
+            "Ankle boot",
+            "Ankle boot",
+            "Sandal"
+          ],
+          [
+            "Sneaker",
+            "Sneaker",
+            "Ankle boot",
+            "Sneaker",
+            "Sandal"
+          ],
+          [
+            "Sneaker",
+            "Sneaker",
+            "Sneaker",
+            "Sandal",
+            "Sandal"
+          ]
+        ]
+      },
+      {
+        "id": 19,
+        "name": "T-shirt/top",
+        "pixels": "AAAAAAAAAAAANMBzGwEBH4+zIAAAAAAAAAAAAAAAAAAAAAVxudi+5e3c2fLJv96nVwAAAAAAAAAAAAAAADKvwr26ubvHvLjBuby3u8HSDwAAAAAAAAAAAADHwrW8vr28wMfFw8C/vLixvbIAAAAAAAAAAAAwwr29wb29vLy/v77Bvry6wri9KgAAAAAAAAAAwuTEvr2/sbG1u7q4tLW8wLy7v34AAAAAAAAAANvuzb6+s8Dc0eDn3OPOuL28xLq+AAAAAAAAAELr4cq8vt3WvaGpv7DPwu+/ucS4si8AAAAAAACD89nGu+Wzq6Whra+er3ez77XAvsRzAAAAAAAAAGvh/7zTrnvf3eTw2dOW3Na519FHAAAAAAAAAAAAAGPbuuLr4sa+usTT4Oa40XMAAAAAAAAAAAABAgAA28fBzLi+wMO81Ofj2cMAAAMAAAAAAAAAAAIAAN7GxMPFwsHGt+T049jDAAAAAAAAAAAAAAABAADZxcTHxcPFw8LJ6OPRtwAAAQAAAAAAAAAAAgAA2cXFx8bGx8TKv8HDxbgAAAAAAAAAAAAAAAIAANfGxsfHycnGycXBuca3AAABAAAAAAAAAAACAADUx8bGycrKxcfGxr7HtwAAAQAAAAAAAAAAAgAA1snHx8nKysfJxsW/xrkAAAEAAAAAAAAAAAIAANjLx8nKzMrHycbFwcS/AAABAAAAAAAAAAACAADZysXLysrMy8rJxsPDyQAAAQAAAAAAAAAAAwAA2cfFzcvLzMrKysfDw8wAAAEAAAAAAAAAAAIAAN3GxszKysvJx8nHw8TGAAABAAAAAAAAAAACAADgxsnJx8fKycfHx8PEwgAAAQAAAAAAAAAAAgALv8LLycfFxsfGxsbHxsMAAAEAAAAAAAAAAAIAC8HEycTExMTFxsbFxsbMAAABAAAAAAAAAAACAAq/xMHBwsXDw8XFxMLFxwAAAQAAAAAAAAAAAwALxszNycXGwb/DxsrLzt4AAAEAAAAAAAAAAAIAAK+0qMHKysLDys7Du62UAAABAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            14,
+            7,
+            7,
+            11
+          ],
+          [
+            4,
+            14,
+            16,
+            10
+          ],
+          [
+            1,
+            4,
+            13,
+            18
+          ],
+          [
+            7,
+            0,
+            15,
+            21
+          ]
+        ],
+        "pred": [
+          [
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top"
+          ],
+          [
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top",
+            "Bag",
+            "T-shirt/top"
+          ],
+          [
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top"
+          ],
+          [
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top"
+          ]
+        ]
+      },
+      {
+        "id": 18,
+        "name": "Bag",
+        "pixels": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAagAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAQAQXtBPhkHAAAAAAAAAAAAAAAAAAAAAAAAAAIAAp+eqJy0vrKys7Szs7Kuqri5nZKVYwAAAAAAAKO2pqeqrrO5urq8vb27u8HDr7m9trAAAAEBACB+s6KrtLGwsLG2tra3tbW9vrmtua6wPQACAA1AZ8Oss7K1s7O3ure1trSyt7W7sbm0uEoABABDH3/EsLq2srG4tbWzsbW3tLe0srCzo9FOAAUAXACEwLKyta+utLKzsrCysrG5ubW0sqLXUAAEAFwAiMCwtLazsbS0tbKws7Gxt7a3s7Or4E0ABABLBXLGq7ivsLGzs7K1uLe3t7e2uK+xp9FGAQIADVplxay7trSzs7Gvs7e0sLGwsa+qs6jNQgAAAwAy17awrKynpaWkpKmvrqysrKysoqOaxj8BAAAAAIvBusS3t7a2tbO2uLa4uLi4vbe8t988AAAAAAB0zpCxzLi0vLa2uLq5ubm4t7i3urTbSAADAAATcMrDjZTCw7i5uri2t7m2tbOztbOzuykAAAAY/6Szxt+wnr7Lvbm1srCxsK+vsLKysrkjABlhZyKryr/DycOxwtXX1dLQzs7OzsvLyK3jLTFoIAAAS2h2ZYaumX4SCRIREhMTExMUFRIXIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            11,
+            11,
+            7
+          ],
+          [
+            7,
+            1,
+            16,
+            10
+          ],
+          [
+            2,
+            9,
+            13,
+            18
+          ],
+          [
+            7,
+            0,
+            21,
+            15
+          ]
+        ],
+        "pred": [
+          [
+            "Bag",
+            "Bag",
+            "Bag",
+            "Bag",
+            "Bag"
+          ],
+          [
+            "Bag",
+            "Bag",
+            "Ankle boot",
+            "Bag",
+            "Sneaker"
+          ],
+          [
+            "Bag",
+            "Bag",
+            "Ankle boot",
+            "Bag",
+            "Sneaker"
+          ],
+          [
+            "Bag",
+            "Bag",
+            "Ankle boot",
+            "Bag",
+            "Sneaker"
+          ]
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Dress",
+        "pixels": "AAAAAAAAAAAAAAMjAAAAAwAtAQAAAAAAAAAAAAAAAAAAAAAAAAAIQAAAAQAARwAAAAAAAAAAAAAAAAAAAAAAAAAAAKQwAAAAT70AAAAAAAAAAAAAAAAAAAAAAAAAAAXh2atKyNCkAAAAAAAAAAAAAAAAAAAAAAAAAAAAyczT39fFjwAAAAAAAAAAAAAAAAAAAAAAAAAAAMDbzc/IzYQAAAAAAAAAAAAAAAAAAAAAAAAAAACV49XVytVpAAEAAAAAAAAAAAAAAAAAAAAAAAEAi9/W1bPcagABAAAAAAAAAAAAAAAAAAAAAAAAAK/c19zAyokAAAAAAAAAAAAAAAAAAAAAAAAAAADw0szZwMmxAAAAAAAAAAAAAAAAAAAAAAAAAAAl28vLyr/IygAAAAAAAAAAAAAAAAAAAAAAAAAAV+HKz8rHxeQAAAAAAAAAAAAAAAAAAAAAAAAAAI3ezNDIyMXLJAAAAAAAAAAAAAAAAAAAAAAAAAC53MfTx8vG0DcAAAAAAAAAAAAAAAAAAAAAAAAA2dbL1sPMx9RcAAAAAAAAAAAAAAAAAAAAAAAAAPbQ0NbCycnSiQAAAAAAAAAAAAAAAAAAAAAAAAP/zdTWxMjOzqEAAAAAAAAAAAAAAAAAAAAAAAAi/8TZ1MXJ0Mi/AAAAAAAAAAAAAAAAAAAAAAAASv/C3dPEydHE2gAAAAAAAAAAAAAAAAAAAAAAAGX+wuLTxcrVw+YAAAAAAAAAAAAAAAAAAAAAAABy+8bk1sjJ1cHrAAAAAAAAAAAAAAAAAAAAAAAAjPXJ5tXIx9TD8gUAAAAAAAAAAAAAAAAAAAAAAJvvyufTycbSwfIXAAAAAAAAAAAAAAAAAAAAAACn6srn1MrEzMH2JwAAAAAAAAAAAAAAAAAAAAAAr9/M6tXNw8rG1S8AAAAAAAAAAAAAAAAAAAAAAOrczOHMxr3Cw91WAAAAAAAAAAAAAAAAAAAAAACC++Pw+ujs5troRQAAAAAAAAAAAAAAAAAAAAAAAFV/iGIyOzJZAAAAAAAAAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            6,
+            7,
+            11
+          ],
+          [
+            2,
+            1,
+            10,
+            16
+          ],
+          [
+            0,
+            4,
+            13,
+            18
+          ],
+          [
+            4,
+            3,
+            15,
+            21
+          ]
+        ],
+        "pred": [
+          [
+            "Dress",
+            "Dress",
+            "Dress",
+            "Dress",
+            "Dress"
+          ],
+          [
+            "Dress",
+            "Dress",
+            "Dress",
+            "Dress",
+            "Dress"
+          ],
+          [
+            "Dress",
+            "Dress",
+            "Dress",
+            "Bag",
+            "Bag"
+          ],
+          [
+            "Dress",
+            "Dress",
+            "Dress",
+            "Dress",
+            "Bag"
+          ]
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Coat",
+        "pixels": "AAAAAAAAAAABAAARACM3NC0AAAAAAAAAAAAAAAAAAAAAAAADAAH6//X+7vTvigAAAAAAAAAAAAAAAAAAAAAAAABYfKr+irv/uyAEAAEAAAAAAAAAAAAAAAAAAAAAVGIAttLz/yUAAAAAAAAAAAAAAAAAAAABAAY4SFuFKwDw2gAAJy4UGQIAAAAAAAAAAAAAAAAwbUY2LEc4QA8UHRw6OTMUAAAAAAAAAAAAAAAAQUlSMTo0IFRFGTI/LhsZHQAAAAAAAAAAAAAADE41gyU5NBRaThQ1PiQRGycAAAAAAAAAAAAAABxVHZo6LysMTEcVIhMVEyErBwAAAAAAAAAAAAArTw2JQSkqClRDDR0cEiktHRUAAAAAAAAAAAAANUkKklUrKglUPxAfGA4hHR0NAAAAAAAAAAAAAD1GAqlmHC8PUDwKHRoATRwbDgAAAAAAAAAAAABDPAO3TiwuDUs+CRgcAKEnDRUAAAAAAAAAAAAASjIE3kYlLhBLQQcaEADyLgcZAAAAAAAAAAAAAEkkC/85LDYLSj8EGgYB2kkAGwAAAAAAAAAAAAhLHRn/Qy4yBk8/CBkAG/RlAB0AAAAAAAAAAAALSw81/zonMRJMQQYbBADcigAcAwAAAAAAAAAAC0oFZ/4xMC4NSUECGQUA0bEAHgcAAAAAAAAAABBLBHn/JC80EENFAhYOAL61ABwIAAAAAAAAAAAWTgCC/hU7OhxKSAEbGACvzAAYCgAAAAAAAAAAF00Am9oUOTUYRkkCGxYAhtYAFAwAAAAAAAAAABhLALm+FUA7IUhIBBofAHraAxEQAAAAAAAAAAAYUQDCnRI5OB5HTQQXGgBv4w0NEwAAAAAAAAAAIE4A4ogzUkknS1AIHCEAZvIQDBMAAAAAAAAAACRGA+pUNEtLOUBCEyknCDTaLQYRAAAAAAAAAAAjRR3wAAAAAAAAAAAAAAAA5W8AEQAAAAAAAAAAQlQtcwAAAAAAAAAAAAAAAHdOGBoAAAAAAAAAADZHHzMAAAEAAAAAAAAAAAAkHhsbAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            7,
+            11
+          ],
+          [
+            4,
+            9,
+            16,
+            10
+          ],
+          [
+            14,
+            3,
+            13,
+            18
+          ],
+          [
+            0,
+            4,
+            15,
+            21
+          ]
+        ],
+        "pred": [
+          [
+            "Coat",
+            "Coat",
+            "Coat",
+            "Coat",
+            "Pullover"
+          ],
+          [
+            "Coat",
+            "Coat",
+            "Coat",
+            "Coat",
+            "Sandal"
+          ],
+          [
+            "Coat",
+            "Coat",
+            "Coat",
+            "Coat",
+            "Sandal"
+          ],
+          [
+            "Coat",
+            "Coat",
+            "Pullover",
+            "Coat",
+            "Sandal"
+          ]
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Sandal",
+        "pixels": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEzU/XTGWOiARAAACAAAAAQAAAAAAAQEAAAMAQq7R29Wzylil6TgAAAAGAAAAAAAAAAEDAQEAMrGKWCUVX5e7r9LlxE4AAAAAAAAAAAAAAAAAAP4SAAAAAAAAACGby9HGb1ZoaWtub3QyHEI4Ly2OGTpKUldaj6eZdVgzF2eShICChoiYPxBKYHx6Ynx8gn1yWzoZAAAAAAAADgoODg8QEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            14,
+            11,
+            7
+          ],
+          [
+            4,
+            7,
+            16,
+            10
+          ],
+          [
+            1,
+            2,
+            13,
+            18
+          ],
+          [
+            2,
+            7,
+            15,
+            21
+          ]
+        ],
+        "pred": [
+          [
+            "Sandal",
+            "Sandal",
+            "Sandal",
+            "Sandal",
+            "Sandal"
+          ],
+          [
+            "Sandal",
+            "Sandal",
+            "Sandal",
+            "Sandal",
+            "Sandal"
+          ],
+          [
+            "Sandal",
+            "Sandal",
+            "Sandal",
+            "Sandal",
+            "Sandal"
+          ],
+          [
+            "Sandal",
+            "Sandal",
+            "Sandal",
+            "Sandal",
+            "Sandal"
+          ]
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Shirt",
+        "pixels": "AAAAAgABAQAAAAA5Q0lMTFM+AAAAAAAAAAAAAAAAAAEBAQAADU+AyaKhrcCstbhsHgAAAAAAAAAAAAAAAQAAZouOZ3OimqWZi4GWiquhGgAAAAAAAAAAAQAAanxsZ2pdZLSck4pVnXJ8mp0AAAAAAAAAAAIAHYZlcWxhdFGSt6RvkoN6hJGpXQABAAAAAAAAAEGDaWVsZGhhSs6uc5Zsd5KYoo0AAAAAAAAAAABse3BqYmRlb0iIhHBzbY6WoKLDAAAAAAAAAAAAh3p3cFNdYWpzW21TbX2ljMGgsAYAAAAAAAAAF4eElWhOYGFnbGxzVHKVnpPRoLI0AAAAAAAAADl8g6BnYGVtbW9scmpxnKOcxKeuVQAAAAAAAABWdH6ghGZgaGtiXXt0cJWgtbqionsAAAAAAAAAcHJwp5JkZGVrYGR+Z3iNnqe7k5SqAAAAAAAAAHx2ZcVZZWRgbGdsemt/i5Z3xJGOswAAAAAAAACDc2HGL2xgYGp3Znhne4yWUc6Sh8IAAAAAAAAEiHZiwRVtYGpmgWR3ZnaNmS3YlIvNDAAAAAAAGIl1ZbsZcVxwXnhpf2FzjpYT1ZSDzCQAAAAAACiNbXWeDHxadGB1cYheb5OjH7+Shs46AAAAAAAngWaTdwB4WndldGp/ZnKStBSSn4HMRgAAAAAAOn5vomUVhFl7bGpmfm90jbIycKmKpFQAAAAAAGyGhrlUSXtXem9maoBybYauYWKgk6+HAAAAAABhjqnGJVRrYXpwbXB+ZmCDrIAz/qikbwAAAAAAAAAMLgJ3Zm17YHR6hGpqgZe4GhQIAAAAAAAAAAAAAAANiWVyZGqGh4Fob3uXwkoAAAAAAAAAAAAAAQMASYRlaGaMbGyDandxjqeHAAEAAAAAAAAAAAAAAHB2a2iLbWF7imt/eIihnwAAAQAAAAAAAAAAAwCOlHBpZVN9e49oc2R+qLIHAAIAAAAAAAAAAAIACX64yKejq5annK7FtqI9AAAAAAAAAAAAAAAAAAAAAB5IX21vb2plRwwAAAAAAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            14,
+            11,
+            7
+          ],
+          [
+            8,
+            5,
+            10,
+            16
+          ],
+          [
+            7,
+            5,
+            13,
+            18
+          ],
+          [
+            6,
+            7,
+            15,
+            21
+          ]
+        ],
+        "pred": [
+          [
+            "Shirt",
+            "Shirt",
+            "Shirt",
+            "Shirt",
+            "Shirt"
+          ],
+          [
+            "Shirt",
+            "Pullover",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top"
+          ],
+          [
+            "Shirt",
+            "T-shirt/top",
+            "Pullover",
+            "T-shirt/top",
+            "T-shirt/top"
+          ],
+          [
+            "Shirt",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top",
+            "T-shirt/top"
+          ]
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Trouser",
+        "pixels": "AAAAAAAAAAABAEOxgZl1gZKNrwAAAAAAAAAAAAAAAAAAAAAAAgDE////8fv/9f9MAAAAAAAAAAAAAAAAAAAAAAAA8+3Z5Ofe2tv/dAAAAAAAAAAAAAAAAAAAAAAAAP/r5+ni4eXe/5EAAAAAAAAAAAAAAAAAAAAAABf/5uXp5eHj3fGnAAAAAAAAAAAAAAAAAAAAAABD/+Hq5+Lj5ODquwAAAAAAAAAAAAAAAAAAAAAAcvnZ6+714+Ph8bAAAAAAAAAAAAAAAAAAAAAAAKf34+f6yPjn4PuTAAAAAAAAAAAAAAAAAAAAAADQ8uHz4QD/6eL/gQAAAAAAAAAAAAAAAAAAAAAA3+7f/6EA/+zf/4cAAAAAAAAAAAAAAAAAAAAAAPXr3v9IAPj+2f+RAAAAAAAAAAAAAAAAAAAAAAD/6eL/BwC/+Nz/fgAAAAAAAAAAAAAAAAAAAAAA/+nn+wAAn/vd/28AAAAAAAAAAAAAAAAAAAAAAP/o7NgAAIP93P9vAAAAAAAAAAAAAAAAAAAAAAD/5POsAAA5+d7/bwAAAAAAAAAAAAAAAAAAAAAA/+b0iwAACv/j/2QAAAAAAAAAAAAAAAAAAAAAAOPt8nEAAAb/5v9ZAAAAAAAAAAAAAAAAAAAAAADM7/WXAAAA/+P/YwAAAAAAAAAAAAAAAAAAAAAAl/XuxgAAAP/q/1wAAAAAAAAAAAAAAAAAAAAAAFn46fgAAAD87f9aAAAAAAAAAAAAAAAAAAAAAAAf8OXiAAAA7+7/XAAAAAAAAAAAAAAAAAAAAAAAAOLp7SIAAOru/18AAAAAAAAAAAAAAAAAAAAAAADp7PREAADR8e1iAAAAAAAAAAAAAAAAAAAAAAEAmPL1gAAAxvHuUQAAAAAAAAAAAAAAAAAAAAACAEn28dMAAMrw7UoAAAAAAAAAAAAAAAAAAAAABAAA5ezRAACe9+5jAAAAAAAAAAAAAAAAAAAAAAEAAMf/9zoAof/8dwAAAAAAAAAAAAAAAAAAAAAAAABin0cAAESwpDoAAAAAAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            15,
+            11,
+            7
+          ],
+          [
+            2,
+            3,
+            16,
+            10
+          ],
+          [
+            14,
+            2,
+            13,
+            18
+          ],
+          [
+            4,
+            9,
+            21,
+            15
+          ]
+        ],
+        "pred": [
+          [
+            "Trouser",
+            "Trouser",
+            "Trouser",
+            "Trouser",
+            "Trouser"
+          ],
+          [
+            "Trouser",
+            "Trouser",
+            "Trouser",
+            "Trouser",
+            "Trouser"
+          ],
+          [
+            "Trouser",
+            "Trouser",
+            "Trouser",
+            "Trouser",
+            "T-shirt/top"
+          ],
+          [
+            "Trouser",
+            "Trouser",
+            "Trouser",
+            "Bag",
+            "Trouser"
+          ]
+        ]
+      },
+      {
+        "id": 1,
+        "name": "Pullover",
+        "pixels": "AAAAAAAAAAAAAA1DAAAAADImAAAAAAAAAAAAAAAAAAAAAAAIeNHi9+3////37uusSAAAAAAAAAAAAAAAAACJ7/zz6uXu9Pbw5ujv+PvCAAAAAAAAAAAAAABm/+fk4+Tp5ubl5Ojo5+Pg/LMAAAAAAAAAAAAA6fHl5///7ufj7vbk5uPq6+XxFAAAAAAAAAAAAPjx5/+VL/zk//LY7uj/5Nzq+jYAAAAAAAAAAAD/8Oj/DwD/7b8AANb/DXv/6vxyAAAAAAAAAAAG/+7v/7EA//8AgnQvQSsl/+z5ogAAAAAAAAAAIP/s9f/MAP9UACUcHwAZDf/s+ccAAAAAAAAAADX/7Pr65wL/FQDd/+w29cbz7vXfAAAAAAAAAABQ/+368P8AACedAADXXhR+/+3v+gAAAAAAAAAAZf/r/fTzhYrQ/8nW/+YHrv/w7v8AAAAAAAAAAH7/6f/46f//8Ojz8+f7///+8+7/AwAAAAAAAACT/+n5tfPj4Obq5ubr5Ovez//s/yMAAAAAAAAAo//13Vb/6enr7Orq6ujy533/7P83AAAAAAAAALX+/8hF/+To6uvq6unr8e1G/+v2OQAAAAAAAADF9/+8bv/g6erq6urq6vD9Rf/s+E0AAAAAAAAAyPb/lZH/3+vq6+vr6u3p/y//7/liAAAAAAAAAMzz/2+t/+Pr6+zr6+vv5f8T4/b5bgAAAAAAAADE8P9t1frl6+vs6+3s7eL/N8v79XgAAAAAAAAAwPP/cujw6Ovr7Ort7Ovl/4ar/PSJAAAAAAAAAL37/5ru6ezq6+zr7uzr6P+mff/zjgAAAAAAAAC3/P+r9+jq6unp6Orp6unw34D/8pcAAAAAAAAAsvP/Oe7x7u7u7ezt7fDt/rA0/++dAAAAAAAAALzw+j7a/9ze3t7f3+De2v+aIP/svAAAAAAAAACC9fIYAAAAAAAAAAAAAAAAACLy9IcAAAAAAAAATP/5FgAAAAAAAAAAAAAAAAAn+f97AAAAAAAAADHNxQsABAECAgICAgICAgMAA669QwAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            16,
+            1,
+            7,
+            11
+          ],
+          [
+            5,
+            10,
+            10,
+            16
+          ],
+          [
+            15,
+            9,
+            13,
+            18
+          ],
+          [
+            7,
+            6,
+            15,
+            21
+          ]
+        ],
+        "pred": [
+          [
+            "Pullover",
+            "Pullover",
+            "Pullover",
+            "Pullover",
+            "Pullover"
+          ],
+          [
+            "Pullover",
+            "Pullover",
+            "Pullover",
+            "Pullover",
+            "Pullover"
+          ],
+          [
+            "Pullover",
+            "Pullover",
+            "Pullover",
+            "Pullover",
+            "Pullover"
+          ],
+          [
+            "Pullover",
+            "Pullover",
+            "Pullover",
+            "Pullover",
+            "Pullover"
+          ]
+        ]
+      },
+      {
+        "id": 0,
+        "name": "Ankle boot",
+        "pixels": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAQAABwAlAAAAAAAAAAAAAAAAAAAAAQIAG1QLAAAAAAAAdwAAAAAAAAAAAAAAAAAAAAEAAFiPbgAAAAAWXWoAAAAAAAAAAAAAAAAAAAAEADWBeJOvnaaHmqiMAAAAAAAAAAAAAAAAAAACAAuJgoCgsJ+nspWXkAAAAAAAAAAAAQACAQADAABzcmqJqJmcpaePnZ4LAAAAAAABAAAAAAADAABZi1pemZWDl6msj5+pMAAAAAAAAAACBAEAAABiiG5tbqKHkJWfp5CeqXcAAAACAgECAAAAABpsdWNvdYichpqanKCNk5yyAAMAAAAAAAAVNVx1b2dzgYaPmqWqmpeaj4qWpSsAABc2QUxVdoB7b3F2f32LhYigjJuhkJusob0+AEReWm9yb3Jzf4eIj35/l5qPlH2iopCKmaLEOkapgWhiZF5hYmZsand4gZWcp76+xMbGu8W9uCQQfqu8vLirmYd4fn+SucPR0P/RsfX8+/v33M4xAAAADENqpLnH0tPS0L6WUggAAACy0Lyvop6XCwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "masks": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            18,
+            11,
+            7
+          ],
+          [
+            12,
+            3,
+            10,
+            16
+          ],
+          [
+            4,
+            14,
+            18,
+            13
+          ],
+          [
+            6,
+            9,
+            21,
+            15
+          ]
+        ],
+        "pred": [
+          [
+            "Ankle boot",
+            "Ankle boot",
+            "Ankle boot",
+            "Ankle boot",
+            "Ankle boot"
+          ],
+          [
+            "Ankle boot",
+            "Sandal",
+            "Ankle boot",
+            "Sandal",
+            "Sandal"
+          ],
+          [
+            "Ankle boot",
+            "Ankle boot",
+            "Ankle boot",
+            "Sandal",
+            "Sandal"
+          ],
+          [
+            "Ankle boot",
+            "Ankle boot",
+            "Ankle boot",
+            "Sandal",
+            "Sandal"
+          ]
+        ]
+      }
+    ],
+    "series": [
+      [
+        91.2,
+        89.91,
+        89.07,
+        88.0,
+        86.26
+      ],
+      [
+        84.12,
+        78.04,
+        67.16,
+        61.22,
+        55.64
+      ],
+      [
+        87.55,
+        80.91,
+        68.99,
+        62.1,
+        54.05
+      ],
+      [
+        91.36,
+        81.07,
+        66.83,
+        56.05,
+        46.49
+      ]
+    ]
+  },
+  "cart": {
+    "Obstacle": [
+      {
+        "ms": 0,
+        "event": "Boot",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": null,
+        "reasons": []
+      },
+      {
+        "ms": 20,
+        "event": "Three clear readings",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 20,
+        "event": "Arm accepted",
+        "state": "ARMED",
+        "left": 0,
+        "right": 0,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 21,
+        "event": "Run accepted",
+        "state": "RUN",
+        "left": 300,
+        "right": 200,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 40,
+        "event": "Range falls to 250 mm",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": 250,
+        "reasons": [
+          "obstacle"
+        ]
+      }
+    ],
+    "Stale range": [
+      {
+        "ms": 0,
+        "event": "Boot",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": null,
+        "reasons": []
+      },
+      {
+        "ms": 20,
+        "event": "Three clear readings",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 20,
+        "event": "Arm accepted",
+        "state": "ARMED",
+        "left": 0,
+        "right": 0,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 21,
+        "event": "Run accepted",
+        "state": "RUN",
+        "left": 300,
+        "right": 200,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 120,
+        "event": "Range is 100 ms old",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      }
+    ],
+    "Lost command": [
+      {
+        "ms": 0,
+        "event": "Boot",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": null,
+        "reasons": []
+      },
+      {
+        "ms": 20,
+        "event": "Three clear readings",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 20,
+        "event": "Arm accepted",
+        "state": "ARMED",
+        "left": 0,
+        "right": 0,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 21,
+        "event": "Run accepted",
+        "state": "RUN",
+        "left": 300,
+        "right": 200,
+        "range": 500,
+        "reasons": [
+          "range_invalid_or_stale"
+        ]
+      },
+      {
+        "ms": 121,
+        "event": "Command is 100 ms old",
+        "state": "HOLD",
+        "left": 0,
+        "right": 0,
+        "range": 500,
+        "reasons": [
+          "command_timeout"
+        ]
+      }
+    ]
+  },
+  "digits": [
+    [
+      971,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      1,
+      3,
+      0
+    ],
+    [
+      0,
+      1124,
+      3,
+      1,
+      0,
+      1,
+      3,
+      0,
+      3,
+      0
+    ],
+    [
+      5,
+      1,
+      1002,
+      3,
+      1,
+      0,
+      1,
+      11,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      987,
+      0,
+      2,
+      0,
+      6,
+      0,
+      14
+    ],
+    [
+      2,
+      0,
+      3,
+      1,
+      958,
+      0,
+      4,
+      3,
+      1,
+      10
+    ],
+    [
+      2,
+      0,
+      0,
+      7,
+      1,
+      870,
+      4,
+      1,
+      4,
+      3
+    ],
+    [
+      4,
+      3,
+      1,
+      1,
+      2,
+      2,
+      944,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      5,
+      7,
+      1,
+      0,
+      0,
+      0,
+      1007,
+      0,
+      7
+    ],
+    [
+      5,
+      0,
+      2,
+      7,
+      4,
+      5,
+      2,
+      5,
+      940,
+      4
+    ],
+    [
+      4,
+      2,
+      0,
+      2,
+      7,
+      1,
+      1,
+      5,
+      2,
+      985
+    ]
+  ],
+  "mlp": [
+    {
+      "id": 1,
+      "width": "96 / 50",
+      "lr": 0.005,
+      "epoch": 20,
+      "acc": 48.01,
+      "loss": 1.4766956217447917
+    },
+    {
+      "id": 2,
+      "width": "128 / 50",
+      "lr": 0.05,
+      "epoch": 11,
+      "acc": 48.4,
+      "loss": 1.5367724487304688
+    },
+    {
+      "id": 3,
+      "width": "96 / 50",
+      "lr": 0.01,
+      "epoch": 12,
+      "acc": 49.53,
+      "loss": 1.4519332275390624
+    },
+    {
+      "id": 4,
+      "width": "128 / 16",
+      "lr": 0.01,
+      "epoch": 15,
+      "acc": 50.28,
+      "loss": 1.4386744873046875
+    },
+    {
+      "id": 5,
+      "width": "200 / 32",
+      "lr": 0.01,
+      "epoch": 12,
+      "acc": 50.61,
+      "loss": 1.4144608032226562
+    },
+    {
+      "id": 6,
+      "width": "32 / 32",
+      "lr": 0.05,
+      "epoch": 14,
+      "acc": 47.41,
+      "loss": 1.5465647623697916
+    },
+    {
+      "id": 7,
+      "width": "64 / 64",
+      "lr": 0.05,
+      "epoch": 12,
+      "acc": 49.07,
+      "loss": 1.5234902465820312
+    },
+    {
+      "id": 8,
+      "width": "32 / 64",
+      "lr": 0.1,
+      "epoch": 4,
+      "acc": 42.97,
+      "loss": 1.5692293782552083
+    },
+    {
+      "id": 9,
+      "width": "96 / 50",
+      "lr": 0.1,
+      "epoch": 11,
+      "acc": 46.67,
+      "loss": 1.5373437825520833
+    },
+    {
+      "id": 10,
+      "width": "64 / 50",
+      "lr": 0.005,
+      "epoch": 20,
+      "acc": 47.64,
+      "loss": 1.4791804361979166
+    },
+    {
+      "id": 11,
+      "width": "64 / 16",
+      "lr": 0.01,
+      "epoch": 14,
+      "acc": 48.93,
+      "loss": 1.4663669311523437
+    },
+    {
+      "id": 12,
+      "width": "96 / 32",
+      "lr": 0.01,
+      "epoch": 12,
+      "acc": 49.01,
+      "loss": 1.450781201171875
+    },
+    {
+      "id": 13,
+      "width": "64 / 50",
+      "lr": 0.1,
+      "epoch": 12,
+      "acc": 48.48,
+      "loss": 1.5868618001302084
+    },
+    {
+      "id": 14,
+      "width": "128 / 50",
+      "lr": 0.01,
+      "epoch": 18,
+      "acc": 50.61,
+      "loss": 1.416268192545573
+    },
+    {
+      "id": 15,
+      "width": "64 / 64",
+      "lr": 0.01,
+      "epoch": 14,
+      "acc": 49.04,
+      "loss": 1.4543250813802084
+    },
+    {
+      "id": 16,
+      "width": "128 / 32",
+      "lr": 0.01,
+      "epoch": 14,
+      "acc": 49.89,
+      "loss": 1.4362902262369792
+    },
+    {
+      "id": 17,
+      "width": "128 / 50",
+      "lr": 0.1,
+      "epoch": 18,
+      "acc": 50.52,
+      "loss": 1.60437197265625
+    },
+    {
+      "id": 18,
+      "width": "64 / 32",
+      "lr": 0.03,
+      "epoch": 9,
+      "acc": 48.65,
+      "loss": 1.4820766723632812
+    },
+    {
+      "id": 19,
+      "width": "64 / 16",
+      "lr": 0.1,
+      "epoch": 4,
+      "acc": 42.25,
+      "loss": 1.6260350423177083
+    },
+    {
+      "id": 20,
+      "width": "64 / 32",
+      "lr": 0.1,
+      "epoch": 9,
+      "acc": 47.56,
+      "loss": 1.5264803059895833
+    },
+    {
+      "id": 21,
+      "width": "200 / 64",
+      "lr": 0.03,
+      "epoch": 9,
+      "acc": 50.0,
+      "loss": 1.4400668416341147
+    },
+    {
+      "id": 22,
+      "width": "32 / 64",
+      "lr": 0.01,
+      "epoch": 18,
+      "acc": 47.19,
+      "loss": 1.5101260294596355
+    },
+    {
+      "id": 23,
+      "width": "32 / 16",
+      "lr": 0.005,
+      "epoch": 20,
+      "acc": 45.07,
+      "loss": 1.5373542805989584
+    },
+    {
+      "id": 24,
+      "width": "64 / 50",
+      "lr": 0.01,
+      "epoch": 14,
+      "acc": 49.37,
+      "loss": 1.4564017252604167
+    },
+    {
+      "id": 25,
+      "width": "128 / 50",
+      "lr": 0.03,
+      "epoch": 9,
+      "acc": 49.79,
+      "loss": 1.438876896158854
+    },
+    {
+      "id": 26,
+      "width": "200 / 32",
+      "lr": 0.1,
+      "epoch": 1,
+      "acc": 39.16,
+      "loss": 1.6869155598958334
+    },
+    {
+      "id": 27,
+      "width": "128 / 16",
+      "lr": 0.05,
+      "epoch": 9,
+      "acc": 47.73,
+      "loss": 1.5323867431640625
+    },
+    {
+      "id": 28,
+      "width": "32 / 50",
+      "lr": 0.01,
+      "epoch": 18,
+      "acc": 48.08,
+      "loss": 1.4894743123372396
+    },
+    {
+      "id": 29,
+      "width": "200 / 16",
+      "lr": 0.05,
+      "epoch": 2,
+      "acc": 43.56,
+      "loss": 1.5755162760416668
+    },
+    {
+      "id": 30,
+      "width": "200 / 64",
+      "lr": 0.1,
+      "epoch": 4,
+      "acc": 45.33,
+      "loss": 1.5553265462239583
+    },
+    {
+      "id": 31,
+      "width": "128 / 32",
+      "lr": 0.03,
+      "epoch": 9,
+      "acc": 48.96,
+      "loss": 1.4868691528320312
+    },
+    {
+      "id": 32,
+      "width": "96 / 64",
+      "lr": 0.03,
+      "epoch": 12,
+      "acc": 49.83,
+      "loss": 1.457235616048177
+    },
+    {
+      "id": 33,
+      "width": "32 / 50",
+      "lr": 0.005,
+      "epoch": 20,
+      "acc": 46.71,
+      "loss": 1.5129173787434895
+    },
+    {
+      "id": 34,
+      "width": "32 / 32",
+      "lr": 0.005,
+      "epoch": 20,
+      "acc": 45.55,
+      "loss": 1.5469421223958333
+    },
+    {
+      "id": 35,
+      "width": "64 / 16",
+      "lr": 0.03,
+      "epoch": 19,
+      "acc": 49.17,
+      "loss": 1.5291476318359376
+    },
+    {
+      "id": 36,
+      "width": "200 / 16",
+      "lr": 0.005,
+      "epoch": 20,
+      "acc": 49.21,
+      "loss": 1.4366324951171876
+    },
+    {
+      "id": 37,
+      "width": "128 / 64",
+      "lr": 0.1,
+      "epoch": 4,
+      "acc": 44.33,
+      "loss": 1.562743046061198
+    },
+    {
+      "id": 38,
+      "width": "32 / 32",
+      "lr": 0.01,
+      "epoch": 18,
+      "acc": 47.27,
+      "loss": 1.496453153483073
+    },
+    {
+      "id": 39,
+      "width": "128 / 64",
+      "lr": 0.01,
+      "epoch": 15,
+      "acc": 49.71,
+      "loss": 1.4347150024414062
+    },
+    {
+      "id": 40,
+      "width": "96 / 32",
+      "lr": 0.005,
+      "epoch": 20,
+      "acc": 48.12,
+      "loss": 1.4738476521809896
+    },
+    {
+      "id": 41,
+      "width": "96 / 16",
+      "lr": 0.1,
+      "epoch": 19,
+      "acc": 47.01,
+      "loss": 1.6530988932291666
+    },
+    {
+      "id": 42,
+      "width": "200 / 16",
+      "lr": 0.1,
+      "epoch": 11,
+      "acc": 48.63,
+      "loss": 1.5709676920572917
+    },
+    {
+      "id": 43,
+      "width": "128 / 32",
+      "lr": 0.1,
+      "epoch": 12,
+      "acc": 50.47,
+      "loss": 1.5297390909830728
+    },
+    {
+      "id": 44,
+      "width": "32 / 16",
+      "lr": 0.03,
+      "epoch": 9,
+      "acc": 46.64,
+      "loss": 1.4980534627278645
+    },
+    {
+      "id": 45,
+      "width": "96 / 64",
+      "lr": 0.05,
+      "epoch": 14,
+      "acc": 49.52,
+      "loss": 1.5950299845377605
+    },
+    {
+      "id": 46,
+      "width": "200 / 32",
+      "lr": 0.005,
+      "epoch": 20,
+      "acc": 49.81,
+      "loss": 1.4354585205078125
+    },
+    {
+      "id": 47,
+      "width": "96 / 64",
+      "lr": 0.1,
+      "epoch": 4,
+      "acc": 47.79,
+      "loss": 1.4749157877604167
+    },
+    {
+      "id": 48,
+      "width": "32 / 16",
+      "lr": 0.05,
+      "epoch": 9,
+      "acc": 47.04,
+      "loss": 1.5213938720703124
+    },
+    {
+      "id": 49,
+      "width": "64 / 32",
+      "lr": 0.05,
+      "epoch": 9,
+      "acc": 48.51,
+      "loss": 1.4817832722981772
+    },
+    {
+      "id": 50,
+      "width": "32 / 64",
+      "lr": 0.05,
+      "epoch": 9,
+      "acc": 45.12,
+      "loss": 1.5760881510416667
+    }
+  ],
+  "mlptest": [
+    50.46000000000001,
+    53.66
+  ],
+  "cnn": [
+    {
+      "width": "1 / 1",
+      "params": 752,
+      "accuracy": 38.080000000000005,
+      "cm": [
+        [
+          401,
+          68,
+          73,
+          24,
+          25,
+          22,
+          32,
+          72,
+          225,
+          58
+        ],
+        [
+          51,
+          569,
+          4,
+          21,
+          1,
+          19,
+          37,
+          32,
+          126,
+          140
+        ],
+        [
+          84,
+          38,
+          241,
+          76,
+          132,
+          81,
+          183,
+          89,
+          64,
+          12
+        ],
+        [
+          36,
+          38,
+          99,
+          222,
+          42,
+          148,
+          259,
+          93,
+          36,
+          27
+        ],
+        [
+          51,
+          20,
+          92,
+          63,
+          285,
+          80,
+          231,
+          127,
+          45,
+          6
+        ],
+        [
+          27,
+          30,
+          136,
+          170,
+          96,
+          205,
+          183,
+          94,
+          41,
+          18
+        ],
+        [
+          19,
+          38,
+          90,
+          107,
+          68,
+          47,
+          527,
+          54,
+          35,
+          15
+        ],
+        [
+          42,
+          49,
+          53,
+          63,
+          87,
+          68,
+          139,
+          434,
+          24,
+          41
+        ],
+        [
+          111,
+          102,
+          18,
+          20,
+          8,
+          19,
+          26,
+          39,
+          602,
+          55
+        ],
+        [
+          61,
+          367,
+          10,
+          17,
+          3,
+          11,
+          31,
+          50,
+          128,
+          322
+        ]
+      ],
+      "epoch": 47
+    },
+    {
+      "width": "16 / 16",
+      "params": 17882,
+      "accuracy": 67.69,
+      "cm": [
+        [
+          744,
+          19,
+          41,
+          27,
+          24,
+          11,
+          4,
+          13,
+          88,
+          29
+        ],
+        [
+          35,
+          787,
+          8,
+          4,
+          1,
+          4,
+          10,
+          8,
+          46,
+          97
+        ],
+        [
+          94,
+          6,
+          558,
+          50,
+          99,
+          75,
+          34,
+          61,
+          14,
+          9
+        ],
+        [
+          27,
+          13,
+          64,
+          493,
+          88,
+          164,
+          52,
+          58,
+          22,
+          19
+        ],
+        [
+          39,
+          8,
+          87,
+          79,
+          625,
+          48,
+          32,
+          69,
+          12,
+          1
+        ],
+        [
+          21,
+          2,
+          58,
+          177,
+          47,
+          577,
+          16,
+          85,
+          12,
+          5
+        ],
+        [
+          14,
+          5,
+          58,
+          91,
+          79,
+          33,
+          688,
+          15,
+          12,
+          5
+        ],
+        [
+          21,
+          5,
+          38,
+          42,
+          68,
+          58,
+          7,
+          747,
+          4,
+          10
+        ],
+        [
+          83,
+          34,
+          14,
+          11,
+          5,
+          5,
+          4,
+          12,
+          805,
+          27
+        ],
+        [
+          50,
+          107,
+          4,
+          21,
+          9,
+          8,
+          8,
+          16,
+          32,
+          745
+        ]
+      ],
+      "epoch": 16
+    },
+    {
+      "width": "128 / 256",
+      "params": 993034,
+      "accuracy": 75.92999999999999,
+      "cm": [
+        [
+          802,
+          10,
+          40,
+          22,
+          16,
+          3,
+          13,
+          10,
+          48,
+          36
+        ],
+        [
+          11,
+          854,
+          12,
+          7,
+          3,
+          6,
+          5,
+          4,
+          18,
+          80
+        ],
+        [
+          63,
+          5,
+          661,
+          53,
+          70,
+          59,
+          43,
+          33,
+          8,
+          5
+        ],
+        [
+          24,
+          7,
+          54,
+          580,
+          55,
+          173,
+          51,
+          35,
+          11,
+          10
+        ],
+        [
+          18,
+          3,
+          60,
+          50,
+          725,
+          46,
+          32,
+          50,
+          9,
+          7
+        ],
+        [
+          18,
+          3,
+          35,
+          170,
+          31,
+          676,
+          14,
+          41,
+          6,
+          6
+        ],
+        [
+          3,
+          6,
+          36,
+          67,
+          36,
+          34,
+          805,
+          7,
+          4,
+          2
+        ],
+        [
+          13,
+          3,
+          38,
+          29,
+          38,
+          63,
+          4,
+          798,
+          1,
+          13
+        ],
+        [
+          51,
+          19,
+          9,
+          12,
+          4,
+          5,
+          9,
+          3,
+          871,
+          17
+        ],
+        [
+          24,
+          73,
+          10,
+          19,
+          8,
+          8,
+          5,
+          13,
+          19,
+          821
+        ]
+      ],
+      "epoch": 15
+    }
+  ],
+  "sentiment": [
+    {
+      "name": "RNN",
+      "acc": 77.46,
+      "loss": 0.47215964612960815,
+      "correct": 3873,
+      "history": [
+        53.1978,
+        57.9556,
+        60.4756,
+        62.3867,
+        63.8467,
+        65.5867,
+        66.9111,
+        68.1378,
+        69.46,
+        70.4067,
+        71.5778,
+        72.3978,
+        73.3622,
+        74.2844,
+        74.9111,
+        75.5422,
+        76.12,
+        76.7489,
+        77.4022,
+        78.1222
+      ]
+    },
+    {
+      "name": "BiRNN",
+      "acc": 78.14,
+      "loss": 0.4602751255989075,
+      "correct": 3907,
+      "history": [
+        53.8489,
+        58.7289,
+        61.0978,
+        62.9667,
+        64.62,
+        66.4378,
+        67.7533,
+        68.8867,
+        70.2178,
+        71.2489,
+        72.3067,
+        73.26,
+        73.9756,
+        74.9511,
+        75.4933,
+        76.3378,
+        76.8333,
+        77.5044,
+        78.1178,
+        78.6244
+      ]
+    },
+    {
+      "name": "LSTM",
+      "acc": 79.7,
+      "loss": 0.43979232597351076,
+      "correct": 3985,
+      "history": [
+        54.2889,
+        59.9822,
+        63.0489,
+        65.4089,
+        67.2933,
+        69.42,
+        70.7689,
+        72.14,
+        73.16,
+        74.1356,
+        75.1044,
+        75.9333,
+        76.6489,
+        77.3756,
+        77.9156,
+        78.3622,
+        78.94,
+        79.2889,
+        79.9133,
+        80.4089
+      ]
+    },
+    {
+      "name": "BiLSTM",
+      "acc": 79.4,
+      "loss": 0.44008086714744565,
+      "correct": 3970,
+      "history": [
+        53.9333,
+        60.4533,
+        63.1911,
+        65.5933,
+        67.4311,
+        69.3067,
+        70.8133,
+        72.12,
+        73.2511,
+        74.2911,
+        75.32,
+        76.0622,
+        76.8089,
+        77.48,
+        78.3711,
+        78.8267,
+        79.2933,
+        79.7911,
+        80.2844,
+        80.8733
+      ]
+    },
+    {
+      "name": "BiLSTM · 100D",
+      "acc": 83.76,
+      "loss": 0.5076578397750855,
+      "correct": 4188,
+      "history": [
+        61.2422,
+        75.1378,
+        79.6667,
+        82.3556,
+        84.0778,
+        85.5533,
+        86.4356,
+        87.5556,
+        88.2867,
+        88.9578,
+        89.9933,
+        90.6644,
+        91.58,
+        92.3444,
+        93.1133,
+        93.6311,
+        94.4644,
+        95.32,
+        95.6067,
+        96.1733
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "image_id": 49919,
+      "file_name": "000000049919.jpg",
+      "captions": {
+        "resnet50_lstm": "A woman standing in a kitchen with a pizza .",
+        "googlenet_lstm": "A man is holding a banana in his hand .",
+        "resnet50_rnn": "A woman sitting at a table with a pizza cutter ."
+      },
+      "note": "The baseline identifies the kitchen, but its pizza is not visible. GoogLeNet invents someone holding a banana, while the RNN describes sitting at a table with a pizza cutter; both miss the visible kitchen activity.",
+      "photo": "https://aaraiz-assignment-work-ece-466.pages.dev/comparison-images/000000049919.90236c88f32cdce0736351b53420dea23e8cf994ce2ed985e18f7416f606335c.jpg"
+    },
+    {
+      "image_id": 116033,
+      "file_name": "000000116033.jpg",
+      "captions": {
+        "resnet50_lstm": "A person riding a motorcycle down a snow covered slope .",
+        "googlenet_lstm": "A person on a surfboard in the water .",
+        "resnet50_rnn": "A man riding a horse on a dirt road ."
+      },
+      "note": "The baseline recognizes the motorcycle, but the image shows it parked on a muddy track with a surfboard, not being ridden on snow. GoogLeNet mentions surfboard and water elements but invents a person on the board; the RNN substitutes a horse for the vehicle.",
+      "photo": "https://aaraiz-assignment-work-ece-466.pages.dev/comparison-images/000000116033.32fba6d3d9654d32cdc6fd6cee1a8374ba0e8728973317a40fd9f800e2c0c195.jpg"
+    },
+    {
+      "image_id": 273741,
+      "file_name": "000000273741.jpg",
+      "captions": {
+        "resnet50_lstm": "A person riding a surfboard on a wave .",
+        "googlenet_lstm": "A person on a surfboard riding a wave .",
+        "resnet50_rnn": "A person riding a surfboard on a wave ."
+      },
+      "note": "All three recognize the person, surfboard and waves, but describe riding; the person is standing in the water holding the board. The baseline and RNN captions are identical, while GoogLeNet mainly changes the word order.",
+      "photo": "https://aaraiz-assignment-work-ece-466.pages.dev/comparison-images/000000273741.e55f3e01911c98180a7bf9907324de5f4f6c9cfcc80cc3ccc6dc38a7b44fb7e7.jpg"
+    },
+    {
+      "image_id": 177118,
+      "file_name": "000000177118.jpg",
+      "captions": {
+        "resnet50_lstm": "A bench with a wooden bench and a bench .",
+        "googlenet_lstm": "A bench sitting on a wooden bench in the grass .",
+        "resnet50_rnn": "A wooden bench sitting in a field next to a tree ."
+      },
+      "note": "All three mention a bench; the baseline is repetitive, while GoogLeNet incorrectly places one bench on another. The RNN's description of a bench near a tree is more coherent, although all three omit the visible people.",
+      "photo": "https://aaraiz-assignment-work-ece-466.pages.dev/comparison-images/000000177118.ea02d764ad5f8c9c01e0f90c14b53fd9399ea25b30e1e16e8ea50aa1e02b4c4e.jpg"
+    }
+  ],
+  "loss": [
+    2.6983282335550656,
+    2.7391235999950565,
+    2.7449962149562914
+  ]
+}
